@@ -68,7 +68,7 @@
 | `concrete.price_grade` | BOQ 强度/子类 → 取哪个价格行（默认同名） |
 | `steel.groups` | 钢筋规格分组顺序 |
 | `steel.price_group` | BOQ 规格分组 → 价格行分组（默认同名） |
-| `fallback` | 某楼某强度无实际浇筑权重时，整笔归入某月（如餐厅 C15 → 2026-09） |
+| `fallback` | 某楼某强度无实际浇筑权重时，整笔归入某月（如某楼栋 C15 → 2026-09） |
 | `expected` | 期望总量（可选；用于校验） |
 | `data_dir` | 存放 CSV 的目录（相对 project.json） |
 | `contract_file` / `assumptions_file` | 合同条款/假设文本（Markdown，可选） |
@@ -79,7 +79,7 @@
 
 | 列 | 说明 |
 |---|---|
-| `building` | 楼栋，如“宿舍楼”“餐厅楼” |
+| `building` | 楼栋名称，按项目实际填写 |
 | `grade` | 强度等级/子类，如 C15、C20普通、C20细石、C30、C30P10 |
 | `quantity` | 清单人材机数量（m³） |
 | `bid_price` | 清单材料单价（除税，元/m³） |
