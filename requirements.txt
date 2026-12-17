@@ -1,0 +1,4 @@
+﻿openpyxl>=3.1
+python-docx>=1.1
+pypdf>=4.0
+# 注：取价脚本 fetch_info_prices.py / ingest_concrete_prices.py 仅用 Python 标准库，无需额外依赖。

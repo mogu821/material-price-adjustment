@@ -1,0 +1,35 @@
+﻿{
+  "project_name": "项目名称",
+  "contract_price": 0,
+  "buildings": ["宿舍楼", "餐厅楼"],
+  "region": "延安",
+  "baseline": {
+    "mode": "bill",
+    "concrete_info_month": "2025-08",
+    "steel_info_issue": "2025年第4期"
+  },
+  "risk_rate": 0.05,
+  "vat_rate": 0.09,
+  "concrete": {
+    "weights": {},
+    "price_grade": {}
+  },
+  "steel": {
+    "groups": ["HPB300", "HRB400≤10", "HRB400 12-18", "HRB400 16-25"],
+    "price_group": {}
+  },
+  "steel_fallback": {},
+  "fallback": {},
+  "expected": {
+    "concrete_total": 0,
+    "rebar_total": 0
+  },
+  "data_dir": "data",
+  "contract_file": "contract.md",
+  "assumptions_file": "assumptions.md",
+  "output": "output/项目名称-材料调价表（清单价基准）.xlsx",
+  "prepared_date": "YYYY-MM-DD",
+  "prepared_by": "",
+  "cover_notes": [],
+  "sources": []
+}

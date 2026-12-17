@@ -1,0 +1,2 @@
+﻿date_start,date_end,month,building,grade_raw,grade_mapped,volume,is_temp,note
+2026-05-14,2026-05-15,2026-05,餐厅楼,C35P10,C35P10,0.000,N,跨日按日拆分
